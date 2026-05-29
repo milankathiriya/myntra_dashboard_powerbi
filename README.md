@@ -23,19 +23,19 @@ The solution integrates multiple seasonal sales datasets (Summer, Winter, and Fe
 <h2>Sales Overview</h2>
 
 <p align="center">
-  <img src="images/ss1.png" width="100%">
+  <img src="images/ss1.PNG" width="100%">
 </p>
 
 <h2>Product Analysis</h2>
 
 <p align="center">
-  <img src="images/ss2.png" width="100%">
+  <img src="images/ss2.PNG" width="100%">
 </p>
 
 <h2>Power Query Workflow</h2>
 
 <p align="center">
-  <img src="images/ss3.png" width="100%">
+  <img src="images/ss3.PNG" width="100%">
 </p>
 
 ---
