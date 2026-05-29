@@ -20,21 +20,23 @@ The solution integrates multiple seasonal sales datasets (Summer, Winter, and Fe
 
 ## Dashboard Preview
 
-### Sales Overview
+<h2>Sales Overview</h2>
 
-![Sales Overview](images/ss1.png)
+<p align="center">
+  <img src="images/ss1.png" width="100%">
+</p>
 
----
+<h2>Product Analysis</h2>
 
-### Product Analysis
+<p align="center">
+  <img src="images/ss2.png" width="100%">
+</p>
 
-![Product Analysis](images/ss2.png)
+<h2>Power Query Workflow</h2>
 
----
-
-### Power Query Workflow
-
-![Power Query Workflow](images/ss3.png)
+<p align="center">
+  <img src="images/ss3.png" width="100%">
+</p>
 
 ---
 
